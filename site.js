@@ -59,7 +59,8 @@
       if(sections[i].getBoundingClientRect().top<=edge) current=i;
     }
     if(Math.ceil(scrollY + innerHeight)>=document.documentElement.scrollHeight-1){
-      current=location.hash==='#talks' && sections[2].getBoundingClientRect().top>header.offsetHeight-12 ? 2 : sections.length-1;
+      const selected=nav.findIndex(link=>link.hash===location.hash);
+      current=selected>0 && sections[selected].getBoundingClientRect().top>=header.offsetHeight-12 ? selected : sections.length-1;
     }
     nav.forEach((link,i)=>{
       if(i===current) link.setAttribute('aria-current','location');

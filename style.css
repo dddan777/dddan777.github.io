@@ -93,6 +93,8 @@ details[open] summary .icon{transform:rotate(180deg)}
 .events a{color:var(--ink);text-decoration:none}
 .events a .icon{color:var(--green)}
 .events p{margin-top:4px}
+.industry h3{text-wrap:balance}
+.industry p{max-width:72ch;margin-top:8px;line-height:1.55;color:var(--body)}
 .city{margin-left:20px;white-space:nowrap}
 .course{padding:30px 0 18px;grid-template-columns:var(--rail) minmax(0,1fr) clamp(200px,19vw,246px)}
 .course>div{padding-right:34px}
@@ -205,6 +207,10 @@ html:not(.enhanced) #in-progress::before{content:"Work in progress";display:bloc
   dialog{padding:20px}
   pre{padding:14px;font-size:13px}
 }
+@media(max-width:495px){
+  .nav-links a[href="#about"]{display:none}
+  .nav-links{gap:3vw}
+}
 @media(max-width:390px){
   .nav-links{gap:3vw;font-size:14.5px}
   .logo{width:34px}
@@ -214,12 +220,18 @@ html:not(.enhanced) #in-progress::before{content:"Work in progress";display:bloc
   .position{font-size:15px}
   .affiliation{font-size:15px}
 }
+@media(max-width:369px){
+  .nav-links .i-out{display:none}
+  .nav-links{font-size:14px;gap:2.5vw}
+}
 @media(max-width:355px){
-  .nav-links .i-out,.contact .icon{display:none}
-  .nav-links{font-size:14px}
-  .nav-links a:first-child{display:none}
+  .contact .icon{display:none}
   .contact{font-size:14px;gap:14px}
   h1{font-size:33px}
+}
+@media(max-width:335px){
+  .logo{width:28px}
+  .nav-links{gap:7px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 @media print{
