@@ -167,11 +167,14 @@ details[open] summary .icon{transform:rotate(180deg)}
 .events .icon{font-size:17px;vertical-align:.02em;color:var(--green)}
 .city{margin-left:20px}
 .events .topic{color:var(--muted);text-decoration-color:#d3dcd4}
+.photo-links{display:flex;flex-wrap:wrap;column-gap:24px}
 .photo-ref{color:var(--green);font-size:16px;display:inline-flex;align-items:center;gap:8px;font-weight:605;margin-top:12px}
 .photo-ref:after{content:"↗";font-size:15px}
 .industry p{color:var(--body)}
+.feature,.course{margin-top:26px;border-top:1px solid var(--line);padding-top:28px}
+.feature .prose{max-width:72ch}
 .course{display:grid;grid-template-columns:1fr minmax(210px,30%);align-items:center;gap:7%}
-.byline{margin:18px 0 4px;font-size:18px}
+.byline{margin:8px 0 4px;font-size:18px}
 .surface{width:100%}
 /* Journal */
 .album-intro{max-width:68ch;margin:16px 0 31px}
@@ -184,6 +187,8 @@ details[open] summary .icon{transform:rotate(180deg)}
 .year .text-link{display:inline-block;font-size:16px;margin-top:14px}
 .print{position:relative;display:block;overflow:hidden;border-radius:3px;background:#e1e6dd}
 .print img{width:100%;height:100%;object-fit:cover;transition:transform .38s ease}
+/* The front camera mirrored the lettering on the research poster. */
+img[src$="journal-humanities-poster.webp"]{scale:-1 1}
 .print span{position:absolute;bottom:9px;right:9px;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#112a27cf;color:white;font:400 22px/1 var(--sans);transition:opacity .2s}
 @media(hover:hover){
   .print span{opacity:0}
@@ -362,11 +367,13 @@ html:not(.enhanced) #in-progress:before{content:"Work in progress";display:block
   .prints{display:grid;grid-template-columns:1fr 1fr;gap:22px 13px}
   .prints figcaption{font-size:14px;margin-top:8px}
   .prints b{font-size:16px}
-  .album-2023 .prints,.album-2024 .prints{grid-template-columns:1.3fr .8fr}
-  .album-2023 figure:first-child,.album-2024 figure:first-child,.album-2025 figure,.album-2026 figure:last-child{grid-column:1/-1}
-  .album-2023 .prints{grid-template-columns:.8fr 1.3fr}
-  .album-2023 figure:last-child .print,.album-2024 figure:nth-child(2) .print{aspect-ratio:4/3}
-  .album-2023 figure:nth-child(2) .print,.album-2024 figure:last-child .print{aspect-ratio:.82}
+  .album-auditorium .prints,.album-esa-singapore .prints{grid-template-columns:1.3fr .8fr}
+  .album-auditorium figure:first-child,.album-esa-singapore figure:first-child,.album-bse-talk figure,.album-esa-melbourne figure:last-child,.album-games-talk figure{grid-column:1/-1}
+  .album-auditorium .prints{grid-template-columns:.8fr 1.3fr}
+  .album-games-talk figure:first-child .print{aspect-ratio:5/4}
+  .album-games-talk figure:first-child img{object-position:50% 46%}
+  .album-auditorium figure:last-child .print,.album-esa-singapore figure:nth-child(2) .print{aspect-ratio:4/3}
+  .album-auditorium figure:nth-child(2) .print,.album-esa-singapore figure:last-child .print{aspect-ratio:.82}
   footer{gap:9px 21px;flex-wrap:wrap;font-size:15px}
   footer>span{flex-basis:100%}
   dialog{padding:18px}
