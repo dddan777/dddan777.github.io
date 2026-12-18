@@ -163,6 +163,7 @@ details[open] summary .icon{transform:rotate(180deg)}
 .related{margin-top:10px}
 .events{list-style:none;padding:0;margin-top:24px;border-top:1px solid var(--line)}
 .events li{grid-template-columns:var(--rail) 1fr auto;gap:0;padding:24px 0}
+@media(min-width:591px){#talks .events li{grid-template-columns:max(100px,var(--rail)) 1fr auto}}
 .events h3{font-size:25px}
 .events .icon{font-size:17px;vertical-align:.02em;color:var(--green)}
 .city{margin-left:20px}
@@ -368,10 +369,10 @@ html:not(.enhanced) #in-progress:before{content:"Work in progress";display:block
   .prints figcaption{font-size:14px;margin-top:8px}
   .prints b{font-size:16px}
   .album-auditorium .prints,.album-esa-singapore .prints{grid-template-columns:1.3fr .8fr}
-  .album-auditorium figure:first-child,.album-esa-singapore figure:first-child,.album-bse-talk figure,.album-esa-melbourne figure:last-child,.album-games-talk figure{grid-column:1/-1}
+  .album-auditorium figure:first-child,.album-esa-singapore figure:first-child,.album-bse-talk figure,.album-forum-moderator figure{grid-column:1/-1}
   .album-auditorium .prints{grid-template-columns:.8fr 1.3fr}
-  .album-games-talk figure:first-child .print{aspect-ratio:5/4}
-  .album-games-talk figure:first-child img{object-position:50% 46%}
+  .album-games-talk .prints{display:flex;flex-wrap:wrap}
+  .album-games-talk figure{min-width:34%}
   .album-auditorium figure:last-child .print,.album-esa-singapore figure:nth-child(2) .print{aspect-ratio:4/3}
   .album-auditorium figure:nth-child(2) .print,.album-esa-singapore figure:last-child .print{aspect-ratio:.82}
   footer{gap:9px 21px;flex-wrap:wrap;font-size:15px}
