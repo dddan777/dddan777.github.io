@@ -98,31 +98,6 @@
   select(0);follow();window.addEventListener('hashchange',follow);
   track();
 
-  // All choices stay on this page. The plotted scores are a hypothetical example.
-  const example=$('.case'), controls=$('.case-controls'), desc=$('#fig-desc');
-  const descriptions=[
-    desc.textContent,
-    'A scored 3, 4, 6, 8 and 9. B scored 7, 6, 5, 6 and 6. Both students had access to AI during practice.',
-    'On a new task without AI, A scored 5 and B scored 8. These scores are hypothetical.'
-  ];
-  controls.hidden=false;
-  controls.addEventListener('click',e=>{
-    const button=e.target.closest('button');
-    if(!button)return;
-    const pick=button.dataset.pick;
-    const stage=pick?2:Number(button.dataset.go);
-    $('#choice-note').textContent=pick==='unsure'?'You held off on a prediction. ':pick?'You expected '+pick+' to score higher. ':'';
-    example.dataset.stage=String(stage);
-    $('.step',example).textContent='0'+(stage+1)+' / 03';
-    desc.textContent=descriptions[stage];
-    const next=$(['.reveal','.predictions button','.again'][stage],controls);
-    next.focus({preventScroll:true});
-    if(example.getBoundingClientRect().top<header.offsetHeight-3 || next.getBoundingClientRect().bottom>innerHeight){
-      example.scrollIntoView({block:'start'});
-    }
-    refresh();
-  });
-
   // The portrait can be browsed without moving the rest of the page.
   const shots=$$('.prints .print');
   const photo=k=>shots.find(el=>el.dataset.view===k);

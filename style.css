@@ -33,7 +33,7 @@ strong{font-weight:625}
 .skip{position:fixed;top:-100px;left:70px;z-index:20;background:var(--green);color:white;padding:9px 15px}
 .skip:focus{top:8px;color:white}
 header{position:sticky;top:0;z-index:8;background:var(--paper)}
-header nav,.nav-links,.nav-end,.cv,.menu,.contact,.contact a,.plate-nav,.plate-nav div,.guide a,.primary,.chart-top,.chart-top span,.tabs,.paper-actions,.tools,.tools a,.tools button,summary,footer,.back,.view-top,.paging,.dialog-head,.dialog-foot,.copy{display:flex;align-items:center}
+header nav,.nav-links,.nav-end,.cv,.menu,.contact,.contact a,.plate-nav,.plate-nav div,.guide a,.primary,.tabs,.paper-actions,.tools,.tools a,.tools button,summary,footer,.back,.view-top,.paging,.dialog-head,.dialog-foot,.copy{display:flex;align-items:center}
 header nav{height:var(--nav);justify-content:space-between;border-bottom:1px solid var(--line)}
 .logo{width:51px;flex:none}
 .nav-links{gap:clamp(18px,2.65vw,42px);font-weight:520;font-size:17px;line-height:1.3}
@@ -87,55 +87,22 @@ header nav{height:var(--nav);justify-content:space-between;border-bottom:1px sol
 .plate-nav button{border-radius:50%;width:33px;height:33px;display:grid;place-items:center;color:var(--green)}
 .plate-nav button:hover{background:#e1ebe4}
 .plate-nav .icon{width:20px;height:20px}
-/* A research question and three views of the same example */
+/* Chapters and research agenda */
 .chapter{padding-block:clamp(48px,5.1vw,75px)}
 .tint{background:var(--mist);border-block:1px solid #d2dfd5}
 .ruled{border-top:1px solid #98aca1}
-.kicker,.eyebrow{font:630 14px/1.35 var(--sans);letter-spacing:.125em;text-transform:uppercase;color:var(--green);margin-bottom:14px}
+.kicker{font:630 14px/1.35 var(--sans);letter-spacing:.125em;text-transform:uppercase;color:var(--green);margin-bottom:14px}
 .kicker{display:flex;align-items:center;gap:12px}
 .kicker:before{content:"";width:27px;height:1.5px;background:currentColor}
-.eyebrow{color:var(--copper)}
 #agenda h2{max-width:31ch;text-wrap:balance}
-.case{display:grid;grid-template-columns:1fr 1.2fr;align-items:center;gap:6%;margin:36px 0 52px}
-.case-text h3,.open-questions h3{font-size:clamp(29px,2.9vw,38px);letter-spacing:-.03em;line-height:1.13}
-.reading-case p,.open-questions p,.prose,.fields p+p,.album-intro{margin-top:14px;font-size:19px;line-height:1.55;text-wrap:pretty}
-.case-controls{margin-top:23px;display:flex;flex-wrap:wrap;gap:12px}
-.predictions{display:flex;flex-wrap:wrap;gap:9px}
-.predictions button,.again{border-radius:5px;border:1px solid #749a8c;padding:9px 14px;font-size:16px;font-weight:580;color:var(--green)}
-.predictions button:hover,.again:hover{background:var(--green);color:white;border-color:var(--green)}
-.enhanced .case[data-stage="0"] :is(.reading-case>div:not(:first-child),.again,.predictions,.series,.guess),
-.enhanced .case[data-stage="1"] :is(.reading-case>div:not(:nth-child(2)),.reveal,.again,.means,.solo),
-.enhanced .case[data-stage="2"] :is(.reading-case>div:not(:last-child),.reveal,.predictions,.means,.guess),
-html:not(.enhanced) :is(.means,.guess,.step){display:none}
-html:not(.enhanced) .reading-case>div+div{margin-top:22px}
-.chart{background:var(--paper);border:1px solid #bdcfc5;padding:23px 26px 19px;border-radius:6px}
-.chart-top{gap:18px;font-size:16px;font-weight:570;color:var(--ink)}
-.chart-top span{gap:6px}
-.chart-top .a:before,.chart-top .b:before{content:"";display:block;width:10px;height:10px;background:var(--green);border-radius:50%}
-.chart-top .b:before{background:var(--copper);border-radius:0;transform:rotate(45deg);width:9px;height:9px}
-.step{margin-left:auto;font-variant-numeric:tabular-nums;letter-spacing:.04em;color:var(--muted);font-size:14px}
-.plot{display:block;width:100%;height:auto;margin:17px 0 11px;overflow:visible;font:15px var(--sans);fill:var(--muted);font-variant-numeric:tabular-nums}
-.gridline{stroke:#d9e0d8}
-.boundary{stroke:#96b1a4;stroke-dasharray:4 4}
-.mean{stroke:var(--green);stroke-width:3}
-.means text,.guess{font:585 20px var(--sans);fill:var(--green)}
-.series{color:var(--green);fill:currentColor}
-.series.b{color:var(--copper)}
-.series polyline{fill:none;stroke:currentColor;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-.b polyline{stroke-dasharray:6 5}
-.series text{font-size:17px;font-weight:660;stroke:var(--paper);stroke-width:4px;paint-order:stroke}
-.chart figcaption{font-size:14.5px;line-height:1.4;color:var(--muted);border-top:1px solid var(--line2);padding-top:12px}
-.open-questions{max-width:74ch}
-.threads-list{border-top:1px solid #b1c7b9;margin-top:25px}
-.thread{border-bottom:1px solid #b1c7b9}
-.thread summary{display:grid;grid-template-columns:24% 1fr 24px;gap:13px;padding:22px 0}
-.thread summary span,.byline{color:var(--green);font-size:17px;font-weight:600}
-.thread b{font:485 clamp(22px,2vw,26px)/1.22 var(--serif);letter-spacing:-.02em}
-.thread i{position:relative;width:20px;height:20px}
-.thread i:before,.thread i:after{content:"";width:16px;height:1.7px;position:absolute;top:9px;left:2px;background:currentColor}
-.thread:not([open]) i:after{transform:rotate(90deg)}
-.thread>div{margin:-6px 4% 24px calc(24% + 13px);max-width:68ch}
-.thread .text-link{display:inline-block;font-weight:550;margin-top:11px;font-size:17px}
+.agenda-intro{margin-top:20px;font-size:clamp(20px,1.8vw,23px);line-height:1.46;text-wrap:balance}
+.agenda-points{margin-top:24px;padding-left:1.1em;font-size:19px;line-height:1.5;text-wrap:pretty}
+.agenda-points li{padding-left:.3em}
+.agenda-points li+li{margin-top:12px}
+.agenda-points li::marker{color:var(--green);font-size:.85em}
+.agenda-points li div{display:grid;grid-template-columns:8.8em 1fr;align-items:baseline}
+.agenda-points strong{color:var(--green)}
+.prose,.fields p+p,.album-intro{margin-top:14px;font-size:19px;line-height:1.55;text-wrap:pretty}
 /* Papers, conference programs and teaching */
 .fields{max-width:83ch;margin:20px 0 32px;font-size:19px}
 .tabs{gap:34px;border-bottom:1px solid #a8bfb1;font-size:18px;font-weight:550;line-height:1.3;color:var(--muted)}
@@ -144,7 +111,7 @@ html:not(.enhanced) .reading-case>div+div{margin-top:22px}
 .tabs [aria-selected="true"]:after{position:absolute;bottom:-1px;left:0;right:0;content:"";height:2px;background:var(--green)}
 .paper,.events li{display:grid;grid-template-columns:var(--rail) 1fr;align-items:baseline}
 .paper{padding:28px 0 24px}
-.paper:first-child,.panel,.case,figure[id]{scroll-margin-top:12px}
+.paper:first-child,.panel,figure[id]{scroll-margin-top:12px}
 .paper+.paper,.events li+li{border-top:1px solid var(--line2)}
 .paper:last-child,.events li:last-child{padding-bottom:0}
 .project .paper-body{grid-column:2}
@@ -175,7 +142,7 @@ details[open] summary .icon{transform:rotate(180deg)}
 .feature,.course{margin-top:26px;border-top:1px solid var(--line);padding-top:28px}
 .feature .prose{max-width:72ch}
 .course{display:grid;grid-template-columns:1fr minmax(210px,30%);align-items:center;gap:7%}
-.byline{margin:8px 0 4px;font-size:18px}
+.byline{margin:8px 0 4px;font-size:18px;color:var(--green);font-weight:600}
 .surface{width:100%}
 /* Journal */
 .album-intro{max-width:68ch;margin:16px 0 31px}
@@ -237,7 +204,7 @@ html:has(dialog[open]){overflow:hidden}
 html:not(.enhanced) #in-progress:before{content:"Work in progress";display:block;border-bottom:1px solid var(--line);padding:24px 0 15px;font:32px var(--serif)}
 @keyframes appear{from{opacity:.25;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:no-preference){
-  .series,.solo,.reading-case>div,.screen img,.portrait img.candid,.thread[open]>div,.paper details[open] .prose{animation:appear .32s ease-out}
+  .screen img,.portrait img.candid,.paper details[open] .prose{animation:appear .32s ease-out}
 }
 @media(max-width:1150px){
   :root{--side:6.8vw;--nav:72px}
@@ -245,8 +212,6 @@ html:not(.enhanced) #in-progress:before{content:"Work in progress";display:block
   .contact{gap:18px;font-size:16px}
   .contact .primary{font-size:16px;padding-inline:14px;gap:8px}
   .position{font-size:20px}.affiliation,.bio{font-size:18px}
-  .case{gap:4%;grid-template-columns:1fr 1.08fr}
-  .chart{padding:19px}
   .guide a{padding-left:0;width:42px}.peek{left:43px}
   .prints{gap:12px}
 }
@@ -261,12 +226,6 @@ html:not(.enhanced) #in-progress:before{content:"Work in progress";display:block
   .nav-links{gap:2.4vw;font-size:16px}
   h1{font-size:6.8vw}
   .plate{width:82%}
-  .case{grid-template-columns:1fr 1fr}
-  .chart{padding:16px}
-  .chart-top{gap:13px;font-size:15px}
-  .chart figcaption{font-size:14px}
-  .thread summary{grid-template-columns:25% 1fr 22px;gap:10px}
-  .thread>div{margin-left:calc(25% + 10px)}
   .album{display:block}
   .year{display:flex;align-items:baseline;justify-content:space-between;gap:5px 14px;margin-bottom:18px;flex-wrap:wrap}
   .year .text-link{margin:0}
@@ -300,18 +259,10 @@ html:not(.enhanced) #in-progress:before{content:"Work in progress";display:block
   .portrait{outline-offset:4px;box-shadow:0 0 0 4px var(--paper)}
   .intro .threads{left:-12%}
   .contact{margin-top:21px}
-  .case{display:flex;flex-direction:column;align-items:stretch;margin:30px 0 37px;gap:0}
-  .case-text{display:contents}
-  .chart{order:1;margin-top:17px;padding:18px 21px}
-  .case-controls{order:2;margin-top:15px}
-  .open-questions p,.reading-case p,.fields,.fields p+p,.prose,.album-intro,.ending p:not(.kicker){font-size:18px}
-  .case-text .eyebrow{margin-bottom:9px}
-  .thread summary{grid-template-columns:1fr 22px;gap:5px 10px;padding-block:19px}
-  .thread summary span{grid-column:1;grid-row:1;font-size:16px}
-  .thread b{grid-column:1;grid-row:2}
-  .thread i{grid-column:2;grid-row:1/3}
-  .thread>div{margin:0 0 21px}
-  .threads-list{margin-top:20px}
+  .agenda-points li div{grid-template-columns:1fr;gap:2px}
+  .agenda-points{margin-top:18px}
+  .agenda-intro{margin-top:15px;font-size:19px}
+  .agenda-points,.fields,.fields p+p,.prose,.album-intro,.ending p:not(.kicker){font-size:18px}
   .course{grid-template-columns:1fr}
   .surface{display:none}
   .ending .wrap{display:block}
@@ -337,21 +288,11 @@ html:not(.enhanced) #in-progress:before{content:"Work in progress";display:block
   .contact .primary{order:0;font-size:16.5px;padding-inline:16px;gap:14px}
   .contact a:not(.primary){order:2;min-height:31px}
   .chapter{padding-block:38px}
-  .kicker,.eyebrow{font-size:12.5px;margin-bottom:12px}
+  .kicker{font-size:12.5px;margin-bottom:12px}
   h2{font-size:clamp(34px,8.4vw,42px)}
   h3,.events h3{font-size:23px}
   #agenda h2{text-wrap:pretty}
-  .case{margin:27px 0 35px}
-  .case-text h3,.open-questions h3{font-size:26px}
-  .chart{padding:14px 13px}
-  .chart-top{font-size:14px;gap:12px}
-  .plot{font-size:18px;margin-block:14px}
-  .series text{font-size:20px}
-  .step{font-size:13px}
-  .chart figcaption{font-size:13.5px}
-  .predictions{gap:6px}
-  .predictions button{font-size:15px;padding:10px 11px}
-  .reading-case p,.open-questions p,.fields,.fields p+p,.prose,.album-intro,.finding,.paper .prose,.authors,.events p,.thread>div,.ending p:not(.kicker){font-size:17px}
+  .agenda-points,.fields,.fields p+p,.prose,.album-intro,.finding,.paper .prose,.authors,.events p,.ending p:not(.kicker){font-size:17px}
   .fields{margin:15px 0 20px}
   .tabs{font-size:16.5px;gap:24px}
   .tabs a{padding-bottom:11px}
@@ -388,8 +329,6 @@ html:not(.enhanced) #in-progress:before{content:"Work in progress";display:block
 @media(max-width:365px){
   .contact{font-size:15px;gap:9px 15px}
   .position,.affiliation{font-size:15px}
-  .predictions button{padding-inline:7px;font-size:14px}
-  .chart-top{gap:8px;font-size:13.5px}
   .tabs{gap:17px;font-size:15.6px}
   .tools{gap:17px;left:104px}
   footer{gap:9px 15px;font-size:14px}
@@ -398,15 +337,15 @@ html:not(.enhanced) #in-progress:before{content:"Work in progress";display:block
 @media print{
   :root{--side:0px;--nav:0px}
   html{font-size:11pt;background:white}
-  header,.guide,.enhanced .guide,.case-controls,.photo-ref,.plate-nav,.threads,.cite,.skip,.back,.tabs,.primary,.surface,dialog,.reading{display:none!important}
+  header,.guide,.enhanced .guide,.photo-ref,.plate-nav,.threads,.cite,.skip,.back,.tabs,.primary,.surface,dialog,.reading{display:none!important}
   .intro,.chapter{padding:18px 0}
   .tint,.ending{background:white}
   .ending,.ending h2,.ending .kicker,.ending a{color:var(--ink)}
   .paper,.events li{padding:12px 0}
   .panel[hidden],details>div{display:block!important}
   h1{font-size:37pt}h2{font-size:24pt}h3,.question{font-size:18pt}
-  p,.finding,.fields,.authors,.events p,.prose{font-size:11pt!important}
-  article,.events li,.album,.case,.course,figure{break-inside:avoid}
+  p,.agenda-points,.finding,.fields,.authors,.events p,.prose{font-size:11pt!important}
+  article,.events li,.album,.course,figure{break-inside:avoid}
   .panel:before{content:"Working papers";display:block;font:17pt var(--serif);padding:14pt 0 0}
   #in-progress:before{content:"Work in progress"}
 }
